@@ -344,6 +344,9 @@ projects:
   - name: Docker MCP Gateway
     github_id: docker/mcp-gateway
     category: "plugins-mcp-cli"
+  - name: SandBase Harness
+    github_id: sandbaseai/sandbase-harness
+    category: "plugins-mcp-cli"
   - name: puppeteer-real-browser-mcp
     github_id: withLinda/puppeteer-real-browser-mcp-server
     labels: ["javascript"]
